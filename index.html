@@ -246,15 +246,30 @@ html.app .tps{grid-template-columns:1fr;gap:10px}html.app .tp{padding:18px;borde
 :root[data-theme=dark] .nbm rect{fill:#f1f3ff}:root[data-theme=dark] .nbm path:first-of-type{fill:#0a0e1d}
 .est{margin:6px 0 4px;padding:16px 18px;border-radius:16px;background:var(--bg);border:1px dashed var(--line);font-size:14px;color:var(--mu)}.est b{display:block;color:var(--ink);font-size:22px;letter-spacing:-.02em;margin:2px 0}.est small{display:block;margin-top:4px}
 .ba{position:relative;max-width:900px;margin:0 auto;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);user-select:none;background:#fff;color:#0b1020}
-.bap{position:absolute;inset:0;padding:5%;overflow:hidden}
-.bap.before{background:#d9d9d9;font-family:"Comic Sans MS","Comic Neue",cursive;clip-path:inset(0 50% 0 0)}
-.bap.before .bt{background:#ff0;border:3px ridge #c00;color:#c00;font-weight:700;text-align:center;padding:6px;font-size:clamp(11px,2.2vw,20px)}
-.bap.before p{margin:8px 0;font-size:clamp(8px,1.4vw,13px);line-height:1.2;color:#222}.bap.before .bl{display:flex;gap:6px;flex-wrap:wrap}.bap.before .bl i{font-style:normal;background:#00c;color:#fff;padding:3px 7px;font-size:clamp(8px,1.3vw,12px);text-decoration:underline}
-.bap.after{background:linear-gradient(135deg,#f5f6fb,#eceeff);font-family:inherit}
-.bap.after .ah{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:clamp(11px,1.8vw,16px)}.bap.after .ah span:last-child{background:#0b1020;color:#fff;padding:6px 12px;border-radius:99px;font-size:clamp(9px,1.4vw,13px)}
-.bap.after h4{margin:5% 0 2%;font-size:clamp(18px,4.4vw,44px);letter-spacing:-.04em;line-height:1}.bap.after h4 em{font-style:normal;color:#4338ff}
-.bap.after p{margin:0 0 3%;color:#5b6385;font-size:clamp(9px,1.5vw,14px);max-width:42ch}.bap.after .ac{display:inline-block;background:#4338ff;color:#fff;padding:7px 16px;border-radius:99px;font-weight:600;font-size:clamp(9px,1.5vw,14px)}
-.bap.after .ag{display:grid;grid-template-columns:repeat(3,1fr);gap:2%;margin-top:4%}.bap.after .ag i{font-style:normal;background:#fff;border:1px solid #e3e6f5;border-radius:12px;padding:8% 6%;font-weight:600;font-size:clamp(8px,1.4vw,13px)}
+.bap{position:absolute;inset:0;overflow:hidden}
+.bap{padding:0}
+.bap.before{z-index:2;background:#fff;color:#222;font-family:Arial,Helvetica,sans-serif;clip-path:inset(0 50% 0 0)}
+.bap.before .bn{display:flex;justify-content:space-between;align-items:center;padding:2.2% 5%;background:#f1f1f1;border-bottom:1px solid #d6d6d6;font-size:clamp(9px,1.5vw,14px)}
+.bap.before .bn b{font-size:clamp(11px,1.8vw,17px)}.bap.before .bn span{color:#555}.bap.before .bn span i{font-style:normal;margin-left:clamp(8px,1.6vw,18px)}
+.bap.before .bh{background:#e9eef4;text-align:center;padding:6% 8%}
+.bap.before h4{margin:0 0 2%;font-size:clamp(15px,3.2vw,32px);font-weight:700;letter-spacing:0}
+.bap.before .bh p{margin:0 auto 3%;max-width:46ch;font-size:clamp(9px,1.5vw,14px);color:#555;line-height:1.5}
+.bap.before .bb{display:inline-block;background:#2f6fd0;color:#fff;padding:.6em 1.4em;border-radius:3px;font-size:clamp(9px,1.5vw,14px)}
+.bap.before .bc{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;padding:4% 6%}
+.bap.before .bc div{font-size:clamp(8px,1.35vw,13px);color:#555;line-height:1.5}.bap.before .bc b{display:block;color:#222;margin-bottom:4px;font-size:clamp(9px,1.6vw,15px)}
+.bap.after{isolation:isolate;z-index:1;background:#0b1030;color:#fff;padding:4%;font-family:inherit}
+.bap.after .o{position:absolute;border-radius:50%;filter:blur(30px);pointer-events:none}
+.bap.after .o1{width:46%;aspect-ratio:1;left:-8%;top:-18%;background:#4f46ff}
+.bap.after .o2{width:40%;aspect-ratio:1;right:-6%;top:18%;background:#ff4f9a;opacity:.85}
+.bap.after .o3{width:40%;aspect-ratio:1;left:32%;bottom:-30%;background:#18c6ff;opacity:.9}
+.bap.after .g{position:relative;z-index:1;background:linear-gradient(135deg,rgba(255,255,255,.3),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(16px) saturate(170%);-webkit-backdrop-filter:blur(16px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 12px 32px rgba(0,0,0,.28)}
+.bap.after .gn{display:flex;justify-content:space-between;align-items:center;padding:1.6% 3%;border-radius:99px;font-weight:800;font-size:clamp(10px,1.7vw,16px)}
+.bap.after .gn span:last-child{padding:.45em 1.1em;border-radius:99px;font-size:.85em;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45)}
+.bap.after h4{position:relative;z-index:1;margin:6% 0 2%;font-size:clamp(18px,4.2vw,42px);letter-spacing:-.035em;line-height:1.02;text-shadow:0 2px 20px rgba(0,0,0,.25)}
+.bap.after p{position:relative;z-index:1;margin:0 0 3%;color:rgba(255,255,255,.85);font-size:clamp(9px,1.5vw,14px);max-width:40ch}
+.bap.after .gb{display:inline-block;position:relative;z-index:1;padding:.7em 1.5em;border-radius:99px;font-weight:700;font-size:clamp(9px,1.5vw,14px)}
+.bap.after .gr{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:2.5%;margin-top:4%}
+.bap.after .gr .g{border-radius:18px;padding:7% 6%;font-weight:700;font-size:clamp(8px,1.4vw,13px)}
 .bal{position:absolute;top:10px;z-index:3;background:#0b1020;color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px}.bal.l{left:10px}.bal.r{right:10px;background:#4338ff}
 .bah{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#4338ff;z-index:4;transform:translateX(-50%);pointer-events:none}.bah::after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:#4338ff;color:#fff;display:grid;place-items:center;font-size:18px}
 .bar{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;margin:0}
@@ -290,9 +305,9 @@ html.app .tps{grid-template-columns:1fr;gap:10px}html.app .tp{padding:18px;borde
 <a class="wc big" href="#work"><i>✓</i><h3>See it before you decide</h3><p>Open our live demos in the Work section, try them on your own phone and judge the quality yourself.</p><span class="go">→</span></a>
 </div></div></section>
 <section id="process" data-tab="services"><div class="wrap"><div class="flow"><div class="rv"><h2 data-k="ph">A clear process. <span class="grad">No surprises.</span></h2><div class="tr" id="tr"></div></div><div class="tl rv" id="ps"></div></div></div></section>
-<section id="ba" data-tab="work"><div class="wrap"><div class="hd rv"><h2>Old website vs a Northbit website.</h2><p>An illustrative example of the difference clear design makes. Drag the slider.</p></div>
-<div class="ba rv" id="ba1"><div class="bap after" aria-label="After: clean modern website"><div class="ah"><span>Your Business</span><span>Call now</span></div><h4>Customers find you.<br><em>Then they call.</em></h4><p>Clear services, fast loading, one tap to call or message on WhatsApp.</p><span class="ac">Book on WhatsApp</span><div class="ag"><i>Services</i><i>Reviews</i><i>Directions</i></div></div>
-<div class="bap before" id="bab" aria-label="Before: cluttered old website"><div class="bt">!!! WELCOME TO OUR WEBSITE !!!</div><p>We are best company in town since many years. We do many things. Call us for all your needs and also visit our shop, we have many items and services which are very good quality and low price call now call now.</p><div class="bl"><i>Home</i><i>About</i><i>Products</i><i>Gallery</i><i>Contact</i><i>Click here</i></div><p>Visitors: 000123 &nbsp; Best viewed in old browser</p></div>
+<section id="ba" data-tab="work"><div class="wrap"><div class="hd rv"><h2>A basic website vs a Northbit website.</h2><p>An illustrative example of the difference clear design makes. Drag the slider.</p></div>
+<div class="ba rv" id="ba1"><div class="bap after" aria-label="After: modern liquid glass website"><i class="o o1"></i><i class="o o2"></i><i class="o o3"></i><div class="gn g"><span>Your Business</span><span>Call now</span></div><h4>Customers find you.<br>Then they call.</h4><p>Clear services, fast loading, one tap to call or message on WhatsApp.</p><span class="gb g">Book on WhatsApp</span><div class="gr"><div class="g">Services</div><div class="g">Reviews</div><div class="g">Directions</div></div></div>
+<div class="bap before" id="bab" aria-label="Before: a basic website"><div class="bn"><b>Your Business</b><span><i>Home</i><i>About</i><i>Services</i><i>Contact</i></span></div><div class="bh"><h4>Welcome to Our Business</h4><p>We offer quality products and services. Contact us today to find out how we can help you.</p><span class="bb">Contact Us</span></div><div class="bc"><div><b>Our Services</b>Details about the services we offer.</div><div><b>About Us</b>A short note about our company.</div><div><b>Contact</b>Phone and address details.</div></div></div>
 <span class="bal l">Before</span><span class="bal r">After</span><div class="bah" id="bah"></div><input class="bar" id="bar" type="range" min="0" max="100" value="50" aria-label="Compare before and after"></div></div></section>
 <section id="case" data-tab="work"><div class="wrap"><div class="hd rv"><h2>Case study: Sri Sai Dental Clinic.</h2><p>How a local clinic website was planned and built to turn searches into appointments.</p></div>
 <div class="cs rv"><div class="csc"><h3>The goal</h3><p>Help people searching for a dentist nearby find the clinic, trust it, and book an appointment without friction.</p></div><div class="csc"><h3>What was built</h3><ul><li>Service pages for each treatment</li><li>Appointment booking form</li><li>One-tap call and WhatsApp</li><li>Google Maps directions, reviews and FAQ</li><li>Local SEO setup</li></ul></div><div class="csc wide" id="csr" hidden><h3>The result</h3><p id="csrt"></p></div></div>
